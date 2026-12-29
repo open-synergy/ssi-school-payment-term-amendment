@@ -6,13 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"Last-Translator: \"Claude (MCP Weblate)\" <claude-tutur@tutur.undagi.io>\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-school-"
+"payment-term-amendment-14/ssi_school_payment_term_amendment/id/>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"PO-Revision-Date: 2026-12-29 15:16+0000\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. module: ssi_school_payment_term_amendment
 #: code:addons/ssi_school_payment_term_amendment/models/school_payment_term_amendment.py:0
@@ -88,7 +91,7 @@ msgstr "Tahun Ajaran"
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__account_id
 msgid "Account"
-msgstr ""
+msgstr "Akun"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__message_needaction
@@ -185,9 +188,8 @@ msgstr "Templat Kebijakan yang Diizinkan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__allowed_pricelist_ids
-#, fuzzy
 msgid "Allowed Pricelists"
-msgstr "Produk yang Diizinkan"
+msgstr "Daftar Harga yang Diizinkan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__allowed_product_ids
@@ -196,15 +198,13 @@ msgstr "Produk yang Diizinkan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__allowed_uom_ids
-#, fuzzy
 msgid "Allowed UoMs"
-msgstr "Produk yang Diizinkan"
+msgstr "Satuan yang Diizinkan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__allowed_usage_ids
-#, fuzzy
 msgid "Allowed Usages"
-msgstr "Detail yang Diizinkan"
+msgstr "Penggunaan yang Diizinkan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__amendment_id
@@ -224,7 +224,7 @@ msgstr "Perubahan"
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__analytic_account_id
 msgid "Analytic Account"
-msgstr ""
+msgstr "Akun Analitik"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,help:ssi_school_payment_term_amendment.field_school_payment_term_amendment__approval_template_id
@@ -402,17 +402,15 @@ msgstr "Termin yang Dibuat"
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__create_uid
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__create_uid
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason__create_uid
-#, fuzzy
 msgid "Created by"
-msgstr "Termin yang Dibuat"
+msgstr "Dibuat oleh"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__create_date
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__create_date
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason__create_date
-#, fuzzy
 msgid "Created on"
-msgstr "Termin yang Dibuat"
+msgstr "Dibuat pada"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__currency_id
@@ -432,9 +430,8 @@ msgstr "Tanggal dokumen perubahan termin pembayaran ini dibuat."
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__name
-#, fuzzy
 msgid "Description"
-msgstr "Operasi"
+msgstr "Deskripsi"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__detail_id
@@ -485,7 +482,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__display_name
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nama Tampilan"
 
 #. module: ssi_school_payment_term_amendment
 #: code:addons/ssi_school_payment_term_amendment/models/school_payment_term_amendment.py:0
@@ -571,7 +568,7 @@ msgstr "Kelompokkan Berdasarkan"
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__id
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__activity_exception_icon
@@ -617,21 +614,21 @@ msgstr "Sisakan hanya satu baris Batalkan/Ubah Harga per detail"
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line____last_update
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason____last_update
 msgid "Last Modified on"
-msgstr ""
+msgstr "Terakhir Diubah pada"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__write_uid
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__write_uid
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Terakhir Diperbarui oleh"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__write_date
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__write_date
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_reason__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Terakhir Diperbarui pada"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__line_ids
@@ -855,6 +852,12 @@ msgid ""
 "* Used for reporting/printing documents that require the company-level\n"
 "  partner instead of the responsible user's partner."
 msgstr ""
+"Mitra (res.partner) yang terhubung dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra "
+"tingkat\n"
+"  perusahaan, bukan mitra pengguna penanggung jawab."
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__term_id
@@ -936,28 +939,27 @@ msgstr "Harga Sebelumnya"
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__price_subtotal
 msgid "Price Subtotal"
-msgstr ""
+msgstr "Subtotal Harga"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__price_unit
 msgid "Price Unit"
-msgstr ""
+msgstr "Harga Satuan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__pricelist_id
 msgid "Pricelist"
-msgstr ""
+msgstr "Daftar Harga"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__product_id
-#, fuzzy
 msgid "Product"
-msgstr "Produk Detail"
+msgstr "Produk"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__product_category_id
 msgid "Product Category"
-msgstr ""
+msgstr "Kategori Produk"
 
 #. module: ssi_school_payment_term_amendment
 #: code:addons/ssi_school_payment_term_amendment/models/school_payment_term_amendment_line.py:0
@@ -975,7 +977,7 @@ msgstr ""
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__quantity
 msgid "Quantity"
-msgstr ""
+msgstr "Kuantitas"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__reason_id
@@ -1045,9 +1047,8 @@ msgstr "Pemeriksa"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model,name:ssi_school_payment_term_amendment.model_school_enrollment
-#, fuzzy
 msgid "School Enrollment"
-msgstr "Pendaftaran"
+msgstr "Pendaftaran Sekolah"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model,name:ssi_school_payment_term_amendment.model_school_payment_term_amendment
@@ -1099,13 +1100,12 @@ msgstr "Pilih pendaftaran berstatus Terbuka atau Selesai"
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,help:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__product_category_id
 msgid "Select category for the current product"
-msgstr ""
+msgstr "Pilih kategori untuk produk saat ini"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__sequence
-#, fuzzy
 msgid "Sequence"
-msgstr "Urutan Termin Baru"
+msgstr "Urutan"
 
 #. module: ssi_school_payment_term_amendment
 #: code:addons/ssi_school_payment_term_amendment/models/school_payment_term_amendment_line.py:0
@@ -1126,22 +1126,22 @@ msgstr ""
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__standard_price_subtotal
 msgid "Standard Price Subtotal"
-msgstr ""
+msgstr "Subtotal Harga Standar"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__standard_price_subtotal_diff
 msgid "Standard Price Subtotal Diff."
-msgstr ""
+msgstr "Selisih Subtotal Harga Standar"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__standard_price_unit
 msgid "Standard Price Unit"
-msgstr ""
+msgstr "Harga Satuan Standar"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__standard_price_unit_diff
 msgid "Standard Price Unit Diff."
-msgstr ""
+msgstr "Selisih Harga Satuan Standar"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment__state
@@ -1176,12 +1176,12 @@ msgstr "Sasaran"
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__price_tax
 msgid "Tax"
-msgstr ""
+msgstr "Pajak"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__tax_ids
 msgid "Tax(es)"
-msgstr ""
+msgstr "Pajak"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,help:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__new_term_line_id
@@ -1273,7 +1273,7 @@ msgstr "Siswa yang ditagih, diambil dari pendaftaran."
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__price_total
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,help:ssi_school_payment_term_amendment.field_school_payment_term_amendment__name
@@ -1320,18 +1320,17 @@ msgstr "Penghitung Pesan yang Belum Dibaca"
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__uom_id
 msgid "UoM"
-msgstr ""
+msgstr "Satuan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__uom_quantity
 msgid "UoM Quantity"
-msgstr ""
+msgstr "Kuantitas Satuan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:ir.model.fields,field_description:ssi_school_payment_term_amendment.field_school_payment_term_amendment_line__usage_id
-#, fuzzy
 msgid "Usage"
-msgstr "Pesan"
+msgstr "Penggunaan"
 
 #. module: ssi_school_payment_term_amendment
 #: model:res.groups,name:ssi_school_payment_term_amendment.school_payment_term_amendment_user_group
@@ -1421,3 +1420,8 @@ msgid ""
 "* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
 "  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."
